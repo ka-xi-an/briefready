@@ -1,14 +1,14 @@
 # The three-minute tour
 
-Everything here happens on **[the live site](https://LIVE-URL)**. Nothing to install.
+Everything here happens on **[the live site](https://briefready-six-chi.vercel.app/)**. Nothing to install.
 
 > [!IMPORTANT]
 > **The AI model doesn't work on the online version.** The site runs on the rules engine, which is not AI, and labels it that way. The AI was measured on a laptop, and those results are saved on the improvements page.
 
 ## Minute one: take a message apart
 
-- [ ] Scroll down the [home page](https://LIVE-URL) once. A five-word request is dismantled in front of you.
-- [ ] In the [workbench](https://LIVE-URL/#capture), load "The slide-2 example" and press **Analyse request**.
+- [ ] Scroll down the [home page](https://briefready-six-chi.vercel.app/) once. A five-word request is dismantled in front of you.
+- [ ] In the [workbench](https://briefready-six-chi.vercel.app//#capture), load "The slide-2 example" and press **Analyse request**.
 - [ ] Hover over **modern**. The item it supports lights up, and it isn't Confirmed.
 - [ ] Open **Questions** and press **Copy top 5**.
 - [ ] Edit something and reload. Still there, and only in your browser.
@@ -17,7 +17,7 @@ Everything here happens on **[the live site](https://LIVE-URL)**. Nothing to ins
 
 ## Minute two: try to fool it
 
-Open [Improvements](https://LIVE-URL/improvements) (**Results** on a phone) and find "Try to sneak a hallucination past the gate".
+Open [Improvements](https://briefready-six-chi.vercel.app//improvements) (**Results** on a phone) and find "Try to sneak a hallucination past the gate".
 
 - [ ] Send the default claim. Its quote is invented, so it is blocked.
 - [ ] Try the vague-word preset. Downgraded.
@@ -46,6 +46,6 @@ Open [Improvements](https://LIVE-URL/improvements) (**Results** on a phone) and 
 - Neither engine meets all three targets on held-out requests.
 - No freelancer interviews, user tests or competitor test yet.
 
-The [progress page](https://LIVE-URL/progress) puts every Round 1 promise next to where it stands.
+The [progress page](https://briefready-six-chi.vercel.app//progress) puts every Round 1 promise next to where it stands.
 
 </details>

@@ -1,6 +1,6 @@
 # The online version
 
-**[Live site](https://LIVE-URL)** · [health check](https://LIVE-URL/api/health)
+**[Live site](https://briefready-six-chi.vercel.app/)** · [health check](https://briefready-six-chi.vercel.app//api/health)
 
 ```mermaid
 flowchart LR
@@ -28,11 +28,10 @@ flowchart LR
 2. Push to GitHub. `.env.local` holds an API key and is in `.gitignore`. Check that it stayed behind anyway.
 3. Import the repository in Vercel. If `package.json` isn't at the top level, set the root directory.
 4. Set no `LLM_` variables. That is what keeps the site on the rules engine.
-5. Replace `https://LIVE-URL` in the README and in `docs/`.
 
 ## Is it alive?
 
-- [ ] [`/api/health`](https://LIVE-URL/api/health) says `"ok": true`, and `"available": false` for `llm`
+- [ ] [`/api/health`](https://briefready-six-chi.vercel.app//api/health) says `"ok": true`, and `"available": false` for `llm`
 - [ ] A demo message gives a brief labelled "Offline rules engine (no AI)"
 - [ ] The notice about the AI is visible in the workbench
 - [ ] **Run rules engine** on the improvements page finishes 30/30

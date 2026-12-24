@@ -2,7 +2,7 @@
 
 One copy per tester. Fill it in during the session, in their words. Leave the bad parts in; the good parts don't fix anything.
 
-The test runs on **[the live site](https://LIVE-URL)**. The AI model doesn't work there, so testers are judging the rules engine.
+The test runs on **[the live site](https://briefready-six-chi.vercel.app/)**. The AI model doesn't work there, so testers are judging the rules engine.
 
 ```mermaid
 flowchart LR

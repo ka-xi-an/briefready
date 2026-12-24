@@ -39,7 +39,7 @@ Before any of that, an AI reply has to pass a Zod schema.
 
 ![The stress test: an invented quote is blocked, a vague word is downgraded, a real quote passes](media/gate.gif)
 
-Feed it something false yourself on the [stress test](https://LIVE-URL/improvements).
+Feed it something false yourself on the [stress test](https://briefready-six-chi.vercel.app//improvements).
 
 <details>
 <summary><b>Quiz:</b> what gets past the gate?</summary>

@@ -1,10 +1,8 @@
-<!-- TODO: once the site is live, replace https://LIVE-URL in this file and in docs/ with its address -->
-
 ![A client writes "Build a modern website quickly." BriefReady finds one decision confirmed, two unclear and nine missing, then asks for the exact date.](docs/media/banner.svg)
 
 # BriefReady
 
-**[Open the live site](https://LIVE-URL)** · [3-minute tour](docs/JUDGE_GUIDE.md) · [How it works](docs/ARCHITECTURE.md) · [Test results](docs/TESTING.md)
+**[Open the live site](https://briefready-six-chi.vercel.app/)** · [3-minute tour](docs/JUDGE_GUIDE.md) · [How it works](docs/ARCHITECTURE.md) · [Test results](docs/TESTING.md)
 
 "Build a modern website quickly." Five words, one decision, nine holes. Somebody will quote a price for that today.
 
@@ -21,11 +19,11 @@ One rule holds the thing together: if the client didn't say it, the brief won't 
 ![Scrolling through the home page: three words are marked, fly to their decisions, and nine empty decisions become questions](docs/media/story.gif)
 
 > [!IMPORTANT]
-> **The AI model does not work on the online version.** It ran on my laptop, and a website can't reach my laptop. The live site uses the rules engine: pattern matching, no AI, same answer every time. The AI's saved results are on the [improvements page](https://LIVE-URL/improvements).
+> **The AI model does not work on the online version.** It ran on my laptop, and a website can't reach my laptop. The live site uses the rules engine: pattern matching, no AI, same answer every time. The AI's saved results are on the [improvements page](https://briefready-six-chi.vercel.app//improvements).
 
 ## Try it
 
-1. Open [the workbench](https://LIVE-URL/#capture) and load a demo message, or paste a real one with the names removed.
+1. Open [the workbench](https://briefready-six-chi.vercel.app//#capture) and load a demo message, or paste a real one with the names removed.
 2. Press **Analyse request**.
 3. Hover over a highlighted word to see what it proves.
 4. Copy the top five questions. Send them. Wait for the client to discover they had no deadline either.
@@ -46,7 +44,7 @@ Partly. There are 30 made-up requests and an answer key I labelled by hand. Thes
 
 Neither engine reaches all three targets. The AI is Ministral 3 8B, about 40 seconds per request on an RTX 4070 laptop GPU, and its lead in accuracy is four decisions out of 120. That is noise wearing a lab coat.
 
-You can check this instead of believing it: press **Run rules engine** on the [improvements page](https://LIVE-URL/improvements).
+You can check this instead of believing it: press **Run rules engine** on the [improvements page](https://briefready-six-chi.vercel.app//improvements).
 
 ## Guess before you click
 
@@ -75,7 +73,7 @@ An engine claims each of these is **Confirmed**. What does the brief show?
 
 </details>
 
-Try your own on the [stress test](https://LIVE-URL/improvements). Proof that I'm wrong gets priority.
+Try your own on the [stress test](https://briefready-six-chi.vercel.app//improvements). Proof that I'm wrong gets priority.
 
 ## Run your own copy, AI included
 
@@ -138,4 +136,4 @@ scripts/              evaluation and labelling
 
 ---
 
-Round 2 entry for CodeWarriors India 2026. [Team Banished God](docs/TEAM.md), a team of one. What was promised in Round 1 and where it stands: [progress](https://LIVE-URL/progress).
+Round 2 entry for CodeWarriors India 2026. [Team Banished God](docs/TEAM.md), a team of one. What was promised in Round 1 and where it stands: [progress](https://briefready-six-chi.vercel.app//progress).
