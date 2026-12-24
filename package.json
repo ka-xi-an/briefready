@@ -1,0 +1,39 @@
+{
+  "name": "briefready",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Turn vague client requests into crystal-clear, evidence-backed project briefs.",
+  "scripts": {
+    "dev": "node node_modules/next/dist/bin/next dev",
+    "build": "node node_modules/next/dist/bin/next build",
+    "start": "node node_modules/next/dist/bin/next start",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "format": "node node_modules/prettier/bin/prettier.cjs --write src scripts tests *.ts *.mts *.mjs",
+    "test": "node node_modules/vitest/vitest.mjs run",
+    "eval": "node node_modules/tsx/dist/cli.mjs scripts/run-eval.ts",
+    "key-sheet": "node node_modules/tsx/dist/cli.mjs scripts/key-sheet.ts",
+    "key-compare": "node node_modules/tsx/dist/cli.mjs scripts/key-compare.ts",
+    "sheet-compare": "node node_modules/tsx/dist/cli.mjs scripts/sheet-compare.ts"
+  },
+  "dependencies": {
+    "@radix-ui/react-tabs": "^1.2.6",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

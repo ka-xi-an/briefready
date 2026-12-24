@@ -1,0 +1,7 @@
+FROM ministral-3:8b
+
+# default is 4k, too small for prompt + answer
+PARAMETER num_ctx 8192
+
+# all layers on the GPU, needs ~6.5 GB free. Remove if it doesn't load
+PARAMETER num_gpu 99

@@ -1,0 +1,28 @@
+<svg width="900" height="330" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Terminal: a client writes 'Build a modern website quickly.' BriefReady finds 1 decision confirmed, 2 unclear and 9 missing, then asks for the exact date.">
+  <style>
+    text { font: 17px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e8eaf2; white-space: pre; }
+    .dim { fill: #8b90a5; } .sun { fill: #ffd43a; } .ok { fill: #6fdca4; } .warn { fill: #ffb454; } .bad { fill: #ff8fa6; }
+    .l { animation: show 12s infinite both; }
+    .b { animation-name: show2; } .c { animation-name: show3; } .d { animation-name: show4; } .e { animation-name: show5; } .f { animation-name: show6; }
+    .cur { animation: blink 1s steps(2) infinite; }
+    @keyframes show  { 0%, 3%  { opacity: 0 } 5%, 95%  { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes show2 { 0%, 14% { opacity: 0 } 16%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes show3 { 0%, 21% { opacity: 0 } 23%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes show4 { 0%, 28% { opacity: 0 } 30%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes show5 { 0%, 38% { opacity: 0 } 40%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes show6 { 0%, 50% { opacity: 0 } 52%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none } }
+  </style>
+  <rect width="900" height="330" rx="10" fill="#12131a"/>
+  <rect width="900" height="38" rx="10" fill="#1f212c"/><rect y="28" width="900" height="10" fill="#1f212c"/>
+  <circle cx="22" cy="19" r="6" fill="#5a2fd0"/><circle cx="42" cy="19" r="6" fill="#ffd43a"/><circle cx="62" cy="19" r="6" fill="#4a4e5e"/>
+  <text x="84" y="25" class="dim" style="font-size:14px">briefready</text>
+  <text x="28" y="76" class="l"><tspan class="sun">client&gt;</tspan> Build a modern website quickly.</text>
+  <text x="28" y="116" class="l b"><tspan class="ok">✓ confirmed</tspan><tspan x="168">deliverable</tspan><tspan x="310">"website"</tspan></text>
+  <text x="28" y="144" class="l c"><tspan class="warn">? unclear  </tspan><tspan x="168">style</tspan><tspan x="310">"modern"</tspan></text>
+  <text x="28" y="172" class="l d"><tspan class="warn">? unclear  </tspan><tspan x="168">timeline</tspan><tspan x="310">"quickly"</tspan></text>
+  <text x="28" y="200" class="l e"><tspan class="bad">— missing  </tspan><tspan x="168">the other nine</tspan><tspan x="310"></tspan></text>
+  <text x="28" y="246" class="l f"><tspan class="sun">ask&gt;</tspan> You said "quickly". What is the exact date it must be ready?</text>
+  <text x="28" y="292"><tspan class="dim">$</tspan> <tspan class="cur sun">█</tspan></text>
+</svg>

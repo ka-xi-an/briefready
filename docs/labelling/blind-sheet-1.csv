@@ -1,0 +1,31 @@
+﻿case_id,request_text,deliverable,pages_scope,features,style_design,content,timeline,budget,acceptance,audience,tech_platform,hosting_domain,maintenance
+c01,"Build a modern website quickly.",C,M,M,U,M,U,M,M,M,M,M,M
+c02,"Hi, I run a bakery in Pune. I need a website with online ordering, around 5 pages (home, menu, about, gallery, contact). I'll send the photos and menu text. Please have it live before 15 November. Budget is ₹40,000.",C,C,C,M,C,C,C,M,M,M,M,M
+c03,"We need an app for our delivery business. Should be user friendly and cheap. ASAP please.",U,M,M,U,M,U,U,M,M,M,M,M
+c04,"Looking for a React + Node.js developer to build a dashboard for tracking inventory. Must support 500 concurrent users and load under 2 seconds. Deploy on AWS. Deadline: 30 March 2027. Budget $3000.",C,M,C,M,M,C,C,C,M,C,C,M
+c05,"Can you make a website for my yoga studio? The style should follow https://example-yoga.com. I will supply all the content, logo and photos.",C,M,M,C,C,M,M,M,M,M,M,M
+c06,"Need an online store to sell handmade candles. Shopify preferred. About 20 products at launch. Customers are mostly women 25-40 in India. Not in a rush.",C,C,M,M,M,U,M,M,C,C,M,M
+c07,"I want something like Uber but for dog walking.",U,M,U,M,M,M,M,M,M,M,M,M
+c08,"Please redesign our company website. The current site is on WordPress and we want to stay on WordPress. We have about 12 pages. Need it done within 3 weeks. The new design should be professional and trustworthy. Our content stays the same, copied from the old site.",C,C,M,U,C,C,M,M,M,C,M,M
+c09,"yo need a ecommerce site 4 my clothing brand. payments via razorpay. also admin panel 2 manage orders. launch b4 feb 10. budget around 1.5 lakh",C,M,C,M,M,C,C,M,M,C,M,M
+c10,"Make a chatbot.",C,M,M,M,M,M,M,M,M,M,M,M
+c11,"We are a law firm of 8 lawyers. We need a simple, clean website that shows our practice areas, attorney profiles and a contact form. Maybe a blog later. Our nephew will write the content. Launch should be by the end of March.",C,C,C,U,C,C,M,M,M,M,M,M
+c12,"Project: Mobile app (Android and iOS) for a gym chain with 3 locations. Features: class booking, membership payments via Stripe, push notifications, trainer profiles. Tech: Flutter + Firebase. Content (images, class descriptions) supplied by gym marketing team. Timeline: MVP in 10 weeks, starting 4 Jan. Budget: $18,000 fixed. Acceptance: app passes Apple/Google review; booking flow completes in under 4 taps; crash-free rate above 99%. Audience: members aged 18-55. Maintenance: 3 months free bug fixing after launch. Hosting: Firebase.",C,M,C,M,C,C,C,C,C,C,C,C
+c13,"Need a landing page for my SaaS product launch next week. It must convert well and look premium.",C,C,M,U,M,U,M,U,M,M,M,M
+c14,"Build a portfolio website for me, a photographer. 5 pages max: home, portfolio, about, pricing, contact. Dark theme with large images. I'll write my own bio and send photos. No rush, maybe 1 month. Budget flexible.",C,C,M,C,C,U,U,M,M,M,M,M
+c15,"Our startup needs an MVP. It should be scalable and secure and use the latest technologies. The investor meeting is in 6 weeks so we need a demo by then.",U,M,M,M,M,C,M,U,M,U,M,M
+c16,"Hello, I would like a website. My friend said it should be on Wix because it is cheap. Not sure about pages, maybe 3 or 4? Need a contact form and WhatsApp button. Please advise on style.",C,U,C,M,M,M,U,M,M,U,M,M
+c17,"Our React Native app crashes sometimes. Please fix it ASAP, the client is angry.",C,M,M,M,M,U,M,M,M,C,M,M
+c18,"I need a booking website for my salon with online payments. Pages: home, services, book now, contact. The design: pink and gold colours, rounded fonts. I will provide the content by 5 January. The website must be live by 20 January. I already have a GoDaddy domain. Budget 25k INR.",C,C,C,C,C,C,C,M,M,M,C,M
+c19,"Asdf test please ignore 12345",M,M,M,M,M,M,M,M,M,M,M,M
+c20,"So basically my cousin runs a travel agency and they have been using Excel and WhatsApp for everything and it's a mess. They want some kind of system where customers can see packages and also the staff can manage bookings. Maybe also invoices. I think it should work on phones also. It needs to look good and be easy to use. They want to start using it by summer if possible. I don't know how much it costs, can you tell me?",U,M,C,U,M,U,M,M,C,U,M,M
+h21,"Hi! We're a small NGO and want a donation website. People should be able to donate via UPI and card. We need it in time for Giving Tuesday on 2 December. Keep it warm and friendly. We have a WordPress site already but it's slow.",C,M,C,U,M,C,M,M,M,U,M,M
+h22,"Need a mobile game like Flappy Bird but with space theme. Unity. Budget 2000 USD, 4 weeks.",C,M,U,C,M,C,C,M,M,C,M,M
+h23,"Our school needs a portal for parents to see their kids' grades and attendance and pay fees. About 600 students. Should be secure obviously. Want to launch at the start of the new academic year.",C,M,C,M,M,U,M,U,C,M,M,M
+h24,"I need 3 landing pages for different ad campaigns, each with a lead form that sends to HubSpot. Copy and designs will come from our marketing agency in Figma. Go live 14 Feb.",C,C,C,C,C,C,M,M,M,C,M,M
+h25,"can u build me a website like airbnb",C,M,U,M,M,M,M,M,M,M,M,M
+h26,"We want a full e-commerce platform with all the usual features, nothing fancy, nice design, delivered in a reasonable time and for a fair price.",C,M,U,U,M,U,U,M,M,M,M,M
+h27,"Please build a REST API in Python (FastAPI) for our inventory system. Endpoints: products, orders, suppliers. Needs JWT auth, 99.9% uptime, deployed on our Azure subscription, with docs. We'll need it by Q2.",C,C,C,M,M,U,M,C,M,C,C,M
+h28,"Looking to revamp our restaurant's site before the festive season. Mobile friendly, with online table booking and an updated menu. Not sure how many pages. Open to suggestions on tech.",C,U,C,M,M,U,M,M,M,C,M,M
+h29,"Budget is 5 lakhs. Need a CRM for our sales team of 15 to track leads and send follow-up emails. Integrates with Gmail. Must be live by 1 April. Hosted on our own servers. Two months of support after launch.",C,M,C,M,M,C,C,M,C,C,C,C
+h30,"Hey, quick one: can you do a small website for my dentist clinic? Something trustworthy-looking. Maybe 4-5 pages. I'll get back to you on the rest.",C,U,M,U,M,M,M,M,M,M,M,M
