@@ -1,6 +1,6 @@
 # The online version
 
-**[Live site](https://briefready-six-chi.vercel.app/)** · [health check](https://briefready-six-chi.vercel.app//api/health)
+**[Live site](https://briefready-six-chi.vercel.app/)** · [health check](https://briefready-six-chi.vercel.app/api/health)
 
 ```mermaid
 flowchart LR
@@ -31,7 +31,7 @@ flowchart LR
 
 ## Is it alive?
 
-- [ ] [`/api/health`](https://briefready-six-chi.vercel.app//api/health) says `"ok": true`, and `"available": false` for `llm`
+- [ ] [`/api/health`](https://briefready-six-chi.vercel.app/api/health) says `"ok": true`, and `"available": false` for `llm`
 - [ ] A demo message gives a brief labelled "Offline rules engine (no AI)"
 - [ ] The notice about the AI is visible in the workbench
 - [ ] **Run rules engine** on the improvements page finishes 30/30

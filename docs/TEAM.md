@@ -7,7 +7,7 @@ A team of one. Meetings are short.
 | Member | Ajinkya K. Mali (ka-xi-an) |
 | Skills | Working with AI models and tools, product building, research and technical writing |
 | GitHub | [ka-xi-an](https://github.com/ka-xi-an) |
-| LinkedIn | <!-- TODO: add the profile link --> `[add link]` |
+| LinkedIn | [ka-xi-an](https://www.linkedin.com/in/ka-xi-an/) |
 
 ## Contributions
 

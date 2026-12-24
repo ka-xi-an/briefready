@@ -8,7 +8,7 @@ Everything here happens on **[the live site](https://briefready-six-chi.vercel.a
 ## Minute one: take a message apart
 
 - [ ] Scroll down the [home page](https://briefready-six-chi.vercel.app/) once. A five-word request is dismantled in front of you.
-- [ ] In the [workbench](https://briefready-six-chi.vercel.app//#capture), load "The slide-2 example" and press **Analyse request**.
+- [ ] In the [workbench](https://briefready-six-chi.vercel.app/#capture), load "The slide-2 example" and press **Analyse request**.
 - [ ] Hover over **modern**. The item it supports lights up, and it isn't Confirmed.
 - [ ] Open **Questions** and press **Copy top 5**.
 - [ ] Edit something and reload. Still there, and only in your browser.
@@ -17,7 +17,7 @@ Everything here happens on **[the live site](https://briefready-six-chi.vercel.a
 
 ## Minute two: try to fool it
 
-Open [Improvements](https://briefready-six-chi.vercel.app//improvements) (**Results** on a phone) and find "Try to sneak a hallucination past the gate".
+Open [Improvements](https://briefready-six-chi.vercel.app/improvements) (**Results** on a phone) and find "Try to sneak a hallucination past the gate".
 
 - [ ] Send the default claim. Its quote is invented, so it is blocked.
 - [ ] Try the vague-word preset. Downgraded.
@@ -46,6 +46,6 @@ Open [Improvements](https://briefready-six-chi.vercel.app//improvements) (**Resu
 - Neither engine meets all three targets on held-out requests.
 - No freelancer interviews, user tests or competitor test yet.
 
-The [progress page](https://briefready-six-chi.vercel.app//progress) puts every Round 1 promise next to where it stands.
+The [progress page](https://briefready-six-chi.vercel.app/progress) puts every Round 1 promise next to where it stands.
 
 </details>

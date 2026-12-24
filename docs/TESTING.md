@@ -3,7 +3,7 @@
 A tool that calls other people vague should be able to say how often it is wrong.
 
 > [!NOTE]
-> **The AI model doesn't work on the online version**, so [the live site](https://briefready-six-chi.vercel.app//improvements) can only rerun the rules engine. The AI figures were measured on a laptop on 23 December 2026 and saved.
+> **The AI model doesn't work on the online version**, so [the live site](https://briefready-six-chi.vercel.app/improvements) can only rerun the rules engine. The AI figures were measured on a laptop on 23 December 2026 and saved.
 
 ## Results
 
